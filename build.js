@@ -110,7 +110,7 @@ function htmlToText(html) {
 function visibleFaq(html) {
   const body = html.split('</head>')[1] || '';
   const patterns = [
-    /<summary[^>]*>(.*?)<\/summary>\s*<p[^>]*>(.*?)<\/p>/gs,
+    /<summary[^>]*>((?:(?!<\/summary>).)*?)<\/summary>\s*<p[^>]*>(.*?)<\/p>/gs,
     /class="faq-q">(.*?)<\/div>\s*<p class="faq-a">(.*?)<\/p>/gs,
   ];
   return patterns.flatMap((re) =>

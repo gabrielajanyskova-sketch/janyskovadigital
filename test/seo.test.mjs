@@ -151,3 +151,18 @@ test('city pages stay concise and keep their local content and business identity
     assert.deepEqual(localBusiness.address, business.address, city.slug);
   }
 });
+
+test('FAQPage: every question is a short visible question, not a captured page section', async () => {
+  for (const page of await pages()) {
+    const html = await readFile(page, 'utf8');
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      for (const node of [].concat(JSON.parse(json))) {
+        if (node['@type'] !== 'FAQPage') continue;
+        for (const question of node.mainEntity) {
+          assert.ok(question.name.length < 250, `${page}: ${question.name.slice(0, 80)}`);
+          assert.ok(!question.name.includes('</'), page);
+        }
+      }
+    }
+  }
+});
