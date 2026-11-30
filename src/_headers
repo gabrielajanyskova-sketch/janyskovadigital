@@ -10,6 +10,11 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com {{cspScriptHashes}} https://static.cloudflareinsights.com; style-src 'self' {{cspStyleHashes}}; img-src 'self' data:; font-src 'self'; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://cloudflareinsights.com; form-action 'self' https://testwebu.janyskovadigital.cz; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
+# Technická adresa Cloudflaru nemá konkurovat janyskovadigital.cz ve vyhledávání
+# (náhledová nasazení mají noindex od Cloudflaru automaticky, produkční pages.dev ne)
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 /
   Link: </sitemap.xml>; rel="sitemap", </llms.txt>; rel="describedby"
 
