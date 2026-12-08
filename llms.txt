@@ -40,6 +40,7 @@ Weby vznikají v HTML, CSS a JavaScriptu. Rychlost, přístupnost a zabezpečen�
 
 ## Blog — všechny články
 
+- [Můžu firmě poslat nabídku e-mailem? Co říká zákon a ÚOOÚ](https://janyskovadigital.cz/blog/obchodni-sdeleni-emailem): Nabídka e-mailem bez souhlasu je zakázaná i vůči firmám. Co říká zákon 480/2004 Sb. a ÚOOÚ, kdy smíte psát bez souhlasu a jak získat zákazníky legálně.
 - [Máte hotový e-shop? Co musí splňovat podle zákona i zákazníků](https://janyskovadigital.cz/blog/eshop-kontrolni-seznam): Tlačítko objednávky, odstoupení, reklamace, slevy, recenze, cookies i přístupnost. Kontrolní seznam pro e-shop v roce 2026 se zdroji a bez strašení.
 - [Jak dostat web na první stránku Googlu: co platí v roce 2026](https://janyskovadigital.cz/blog/jak-dostat-web-na-prvni-stranku-google): Bez placených triků: co Google sám doporučuje, co se změnilo v listopadu 2026 a čím má malá firma začít, aby ji zákazníci našli.
 - [Předělání starého webu: kdy se vyplatí a kdy stačí oprava](https://janyskovadigital.cz/blog/predelani-stareho-webu): Starý web nemusíte hned zahodit. Podle čeho poznat, že se vyplatí redesign, kdy stačí menší úprava a jak při předělání neztratit pozice v Googlu.
