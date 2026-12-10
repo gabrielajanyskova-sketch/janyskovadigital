@@ -1,14 +1,11 @@
 # City pages bez lomítka → s lomítkem
 /ostrava /ostrava/ 301
 /frenstat /frenstat/ 301
-/roznov /roznov/ 301
 /valasske-mezirici /valasske-mezirici/ 301
 /frydek-mistek /frydek-mistek/ 301
 /hranice /hranice/ 301
 /koprivnice /koprivnice/ 301
 /pribor /pribor/ 301
-/odry /odry/ 301
-/bilovec /bilovec/ 301
 /novy-jicin /novy-jicin/ 301
 
 # Standalone stránky .html → čistá URL
@@ -64,6 +61,17 @@
 /olomouc /tvorba-webu 301
 /olomouc/ /tvorba-webu 301
 /olomouc/* /tvorba-webu 301
+
+# Zrušené městské stránky s duplicitním obsahem (prosinec 2026) → nejbližší město
+/odry /novy-jicin/ 301
+/odry/ /novy-jicin/ 301
+/odry/* /novy-jicin/ 301
+/bilovec /novy-jicin/ 301
+/bilovec/ /novy-jicin/ 301
+/bilovec/* /novy-jicin/ 301
+/roznov /valasske-mezirici/ 301
+/roznov/ /valasske-mezirici/ 301
+/roznov/* /valasske-mezirici/ 301
 
 # Staré stránky, které už neexistují (Google je má pořád v indexu)
 /grafika / 301
