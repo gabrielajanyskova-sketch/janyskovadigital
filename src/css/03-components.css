@@ -600,6 +600,9 @@ footer .footer-bottom a:hover {
 .home-offer h3 { font-size: 21px; }
 .home-offer p { color: var(--text-dim); font-size: 14px; }
 .home-offer .home-offer-price { font-size: 20px; color: var(--pink-light); font-weight: 700; }
+.home-offer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; font-size: 13.5px; color: var(--text-dim); line-height: 1.45; }
+.home-offer-list li { position: relative; padding-left: 20px; }
+.home-offer-list li::before { content: "✓"; position: absolute; left: 0; color: var(--pink-light); font-weight: 700; }
 .home-offer span { margin-top: auto; font-size: 13px; color: var(--pink-light); }
 .home-price-note, .home-more { margin-top: 24px; font-size: 14px; color: var(--text-dim); }
 .home-tool-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
@@ -623,7 +626,7 @@ footer .footer-bottom a:hover {
   .home-offer h3 { font-size: 18px; }
   .home-offer .home-offer-price { font-size: 17px; }
 }
-@media (max-width: 360px) { .home-offers { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .home-offers { grid-template-columns: minmax(0, 1fr); } }
 .home-simple :is(.home-more, .home-about-inner) a { color: var(--pink-light); text-underline-offset: 4px; }
 .home-work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .home-work-card { border: 1px solid var(--border); background: var(--card-bg); border-radius: 20px; overflow: hidden; }
