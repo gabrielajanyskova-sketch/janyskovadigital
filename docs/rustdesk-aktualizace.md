@@ -11,11 +11,11 @@ Stránka `/podpora` nabízí ke stažení originální RustDesk pro Windows. Sou
 
 1. U nového vydání najděte soubor `rustdesk-<verze>-x86_64.exe` (Windows, 64 bitů).
 2. Stáhněte ho a zjistěte velikost v bajtech a SHA-256 (Windows PowerShell: `Get-FileHash .\soubor.exe -Algorithm SHA256`, Linux: `sha256sum soubor.exe`). SHA-256 porovnejte s hodnotou u souboru na GitHubu (u assetů vydání je uvedená jako „digest“).
-3. V `functions/api/rustdesk-download.js` změňte `SOURCE`, `LENGTH` a `SHA256`.
+3. V `functions/api/rustdesk-download.js` změňte `VERSION`, `LENGTH` a `SHA256` (adresa souboru se z verze složí sama). Klíč mezipaměti obsahuje verzi i otisk, takže se po změně starý soubor z mezipaměti nepodá.
 4. Na stránce `src/pages/podpora.html` změňte číslo verze v textu „Originální RustDesk …“.
 5. `npm test`, nasadit a jednou soubor stáhnout přes `https://janyskovadigital.cz/api/rustdesk-download`. Musí přijít celý soubor, ne hláška „Stažení je dočasně nedostupné“.
 
-Pokud by stahování opakovaně selhávalo (výpadek GitHubu nebo limity Cloudflare), ověřený soubor lze nahrát do Cloudflare R2 a funkci upravit, aby ho četla odtud.
+Ověřený soubor se ukládá do mezipaměti Cloudflare, takže GitHub se nestahuje při každém kliknutí. Jedna IP adresa může stáhnout nejvýš 5× za 10 minut (pojistka v rámci jedné instance funkce; globální limit lze nastavit bindingem `DOWNLOAD_LIMITER` nebo pravidlem WAF). Pokud by stahování opakovaně selhávalo (výpadek GitHubu), ověřený soubor lze nahrát do Cloudflare R2 a funkci upravit, aby ho četla odtud.
 
 ## Server support.janyskovadigital.cz (Hetzner)
 

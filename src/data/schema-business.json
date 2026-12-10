@@ -29,8 +29,7 @@
       "@id": "https://janyskovadigital.cz/#person"
     },
     "sameAs": [
-      "https://www.instagram.com/janyskovadigital.cz",
-      "https://www.facebook.com/share/1Fqd1skkB3/?mibextid=wwXIfr"
+      "https://www.instagram.com/janyskovadigital.cz"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
