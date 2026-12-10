@@ -18,7 +18,7 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-cs-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dm-serif-display-cs-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>html,body{background:#08060c;color:#f5f0fa}</style>
-<link rel="stylesheet" href="/style.css?v=25ad151971">
+<link rel="stylesheet" href="/style.css?v=67f5f96c95">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:image:alt" content="Kolik bude stát váš web? Krátký test a orientační cena">
 <meta name="twitter:card" content="summary_large_image">
@@ -149,6 +149,7 @@
       <div class="section-tag centered">Kontakt</div>
       <h2 class="section-title centered">Pojďme probrat<br><em>váš web.</em></h2>
       <p class="contact-lead">Stačí mi napsat, co máte v hlavě. Ozvu se vám osobně do 24 hodin.</p>
+      <p class="contact-slots"><span class="contact-slots-dot" aria-hidden="true"></span>Mám volné termíny, na vašem webu můžu začít hned.</p>
       <div class="section-cta--sm">
         <div class="hero-guarantee">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#f0147a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -160,6 +161,13 @@
         <input type="hidden" name="subject" value="Nová poptávka z webu — priprava-webu">
         <!-- Past na roboty: server zprávu zahodí, když je pole zaškrtnuté -->
         <input type="checkbox" name="botcheck" class="form-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <fieldset class="form-choice">
+          <legend>Co potřebujete?</legend>
+          <label><input type="radio" name="typ" value="Nový web"><span>Nový web</span></label>
+          <label><input type="radio" name="typ" value="Předělání webu"><span>Předělání webu</span></label>
+          <label><input type="radio" name="typ" value="E-shop"><span>E-shop</span></label>
+          <label><input type="radio" name="typ" value="Ještě nevím"><span>Ještě nevím</span></label>
+        </fieldset>
         <div class="form-row">
           <div class="form-group">
             <label for="jmeno">Jméno</label>
@@ -175,13 +183,15 @@
           <input type="url" id="web" name="web" placeholder="https://vas-web.cz (nepovinné)">
         </div>
         <div class="form-group">
-          <label for="zprava">Zpráva</label>
-          <textarea id="zprava" name="message" placeholder="Řekněte mi něco o svém projektu — čím více víte, tím lépe se připravím." required></textarea>
+          <label for="zprava">Zpráva (nepovinné)</label>
+          <textarea id="zprava" name="message" placeholder="Pár slov o vašem podnikání nebo nápadu (nepovinné)" rows="4"></textarea>
         </div>
         <button type="submit" class="btn-primary btn-submit">
           Odeslat zprávu
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </button>
+        <p class="form-next"><strong>Co bude dál?</strong> Do 24 hodin se vám ozvu, probereme, co potřebujete, a pošlu vám cenu. Konzultace i cenová nabídka jsou zdarma a nezávazné.</p>
+        <p class="form-call">Raději zavoláte? <a href="tel:+420739395800">739 395 800</a></p>
         <div aria-live="polite" aria-atomic="true" id="form-status"></div>
         <p class="form-note">Údaje z formuláře použiji jen k odpovědi na vaši poptávku. Více v&nbsp;<a href="/ochrana-udaju">zásadách ochrany osobních údajů</a>.</p>
       </form>
@@ -251,5 +261,5 @@
     </div>
   </div>
 </footer>
-<script src="/main.js?v=448591feb1" defer></script>
+<script src="/main.js?v=ceb29d31b8" defer></script>
 </body></html>

@@ -43,7 +43,9 @@ if (contactForm) {
     const jmeno  = contactForm.querySelector('#jmeno').value.trim();
     const email  = contactForm.querySelector('#email').value.trim();
     const zprava = contactForm.querySelector('#zprava').value.trim();
-    if (!jmeno || !email || !zprava) { showMsg(contactForm, 'Vyplňte prosím všechna pole.'); return; }
+    const typ    = contactForm.querySelector('input[name="typ"]:checked');
+    if (!jmeno || !email) { showMsg(contactForm, 'Vyplňte prosím jméno a e-mail.'); return; }
+    if (!zprava && !typ) { showMsg(contactForm, 'Vyberte, co potřebujete, nebo napište pár slov.'); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showMsg(contactForm, 'Zadejte platnou e-mailovou adresu.'); return; }
 
     contactForm.querySelector('.form-msg')?.remove();

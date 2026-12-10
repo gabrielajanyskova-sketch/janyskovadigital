@@ -12,6 +12,7 @@ const TURNSTILE_HOSTS = new Set(['janyskovadigital.cz', 'www.janyskovadigital.cz
 const FIELDS = {
   jmeno: 'Jméno',
   email: 'E-mail',
+  typ: 'Co potřebuje',
   web: 'Web',
   misto: 'Místo',
   message: 'Zpráva',
@@ -56,7 +57,8 @@ export async function onRequestPost({ request, env }) {
   }
 
   const message = data.message || data.zprava;
-  if (!data.jmeno || !data.email || !message) return done(false, 'Vyplňte prosím všechna pole.');
+  if (!data.jmeno || !data.email || !(message || data.typ)) return done(false, 'Vyplňte prosím jméno, e-mail a co potřebujete.');
+  if (data.typ) data.typ = data.typ.slice(0, 40);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email) || data.email.length > 254) return done(false, 'Neplatný e-mail.');
 
   // Token je jednorázový a ověřuje se výhradně na serveru, před odesláním e-mailu.

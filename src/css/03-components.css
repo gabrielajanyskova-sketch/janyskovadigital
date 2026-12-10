@@ -753,3 +753,21 @@ a.action-link:focus-visible, .home-offer:focus-visible, .home-tool-links a:focus
   .about-page-intro > img { width: 200px; }
   .about-page-story { padding-top: 16px; }
 }
+
+/* Poptávka: volné termíny, rychlý výběr a co bude dál. */
+.contact-slots { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 22px; font-size: 14px; font-weight: 600; color: var(--text); }
+.contact-slots-dot { width: 9px; height: 9px; border-radius: 50%; background: #2fd27a; box-shadow: 0 0 0 4px rgba(47,210,122,.18); flex: none; }
+.form-choice { border: 0; margin: 0 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.form-choice legend { width: 100%; margin-bottom: 10px; font-size: 14px; font-weight: 600; color: var(--text); }
+.form-choice label { position: relative; cursor: pointer; }
+.form-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.form-choice span { display: inline-block; padding: 10px 16px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; font-size: 14px; color: var(--text-dim); background: rgba(255,255,255,.03); transition: border-color .2s, background .2s, color .2s; }
+.form-choice label:hover span { border-color: var(--pink-light); }
+.form-choice input:checked + span { border-color: var(--pink-light); background: rgba(240,20,122,.16); color: var(--text); }
+.form-choice input:focus-visible + span { outline: 3px solid var(--pink-light); outline-offset: 2px; }
+.form-next { margin-top: 18px; font-size: 14px; line-height: 1.6; color: var(--text-dim); }
+.form-next strong { color: var(--text); }
+.form-call { margin-top: 8px; font-size: 14px; color: var(--text-dim); }
+.form-call a { color: var(--pink-light); font-weight: 600; }
+.home-work-link { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--pink-light); text-underline-offset: 4px; }
+.hero-slots { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
