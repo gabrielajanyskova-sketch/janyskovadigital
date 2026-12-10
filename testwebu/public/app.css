@@ -1,7 +1,7 @@
 @font-face{font-family:"Plus Jakarta Sans";src:url(/fonts/plus-jakarta-sans-cs-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Plus Jakarta Sans";src:url(/fonts/plus-jakarta-sans-cs-700.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"DM Serif Display";src:url(/fonts/dm-serif-display-latin-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"DM Serif Display";src:url(/fonts/dm-serif-display-latin-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url(/fonts/dm-serif-display-cs-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url(/fonts/dm-serif-display-cs-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
 
 :root{
   --bg:#08060c;--card:rgba(21,15,30,.9);--border:rgba(240,20,122,.18);
@@ -227,3 +227,7 @@ em{font-style:italic;color:var(--pink)}
 .technology-details[open] .technology-toggle{transform:rotate(45deg)}
 .technology-details[open]{padding-bottom:20px}
 @media print{.run-indicator{display:none!important}}
+
+/* Navigace a CTA navazují na hlavní web. */
+.top-nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:flex-end}.top-nav>a:not(.top-cta){font-size:13px;font-weight:700;color:var(--dim);text-decoration:none}.top-nav>a:hover{color:var(--pink-text)}.top-nav>.top-cta:hover{color:#fff;background:#d4116a}
+@media(max-width:600px){.top-inner{gap:12px;flex-wrap:wrap}.top-nav{gap:12px;justify-content:flex-start}.top-nav>a:not(.top-cta){font-size:12px}}
