@@ -11,4 +11,3 @@ import './sticky-cta.js';
 import './magnet-buttons.js';
 import './article-tools.js';
 
-import './readiness.js';

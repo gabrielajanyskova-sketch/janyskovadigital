@@ -31,7 +31,6 @@ Weby vznikají v HTML, CSS a JavaScriptu. Rychlost, přístupnost a zabezpečen�
 - [E-shop na míru](https://janyskovadigital.cz/eshop)
 - [Ceník](https://janyskovadigital.cz/#cenik)
 - [Test webu](https://testwebu.janyskovadigital.cz/): technická kontrola dostupných signálů. Neměří skutečné citace v AI ani neprokazuje právní soulad.
-- [Zadání webu a orientační cena](https://janyskovadigital.cz/priprava-webu): test připravenosti, doporučený rozsah a nezávazný odhad ceny.
 - [Kalkulačka nákladů](https://janyskovadigital.cz/naklady-webu): orientační model podle zadaných nákladů.
 - [Časté otázky](https://janyskovadigital.cz/caste-otazky): ceny, podklady a průběh spolupráce.
 - [Vzdálená podpora](https://janyskovadigital.cz/podpora): předání webu, zaškolení a základní IT pomoc na dálku přes RustDesk, jen po domluvě a se souhlasem klienta. Cena se vždy potvrzuje předem.

@@ -18,7 +18,6 @@ import { createHash } from 'crypto';
 import path from 'path';
 import * as esbuild from 'esbuild';
 import { completeSeo } from './src/lib/seo.js';
-import { questions } from './src/js/readiness-data.js';
 
 const read = (p) => readFile(p, 'utf8');
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -443,20 +442,6 @@ async function build() {
     jsv: hash(mainJs),
     home,
     prices,
-    readinessCount: questions.length,
-    readinessFields: questions
-      .map(
-        (question) =>
-          `      <fieldset data-readiness-step hidden><legend tabindex="-1">${question.title}</legend><div class="readiness-options">\n` +
-          question.options
-            .map(
-              (option, index) =>
-                `        <label><input type="radio" name="${question.name}" value="${index}" required><span>${option.label}</span></label>`,
-            )
-            .join('\n') +
-          '\n      </div></fieldset>',
-      )
-      .join('\n'),
     blogCards: homeBlogCards(articles, articles.length)
       .replaceAll('<h3>', '<h2>')
       .replaceAll('</h3>', '</h2>'),

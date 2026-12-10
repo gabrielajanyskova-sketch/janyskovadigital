@@ -78,6 +78,9 @@
 /jicin /tvorba-webu 301
 /jicin/ /tvorba-webu 301
 /jicin/* /tvorba-webu 301
+/priprava-webu /#kontakt 301
+/priprava-webu/ /#kontakt 301
+/priprava-webu.html /#kontakt 301
 
 # Staré stránky, které už neexistují (Google je má pořád v indexu)
 /grafika / 301
