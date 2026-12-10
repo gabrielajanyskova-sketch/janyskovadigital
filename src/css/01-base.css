@@ -254,7 +254,7 @@ nav {
 .hamburger.open span:nth-child(3) {
   transform: rotate(-45deg) translate(4.5px, -4.5px);
 }
-@media (max-width:768px) {
+@media (max-width:980px) {
   .nav-links {
     display: none;
   }
