@@ -336,3 +336,12 @@
   color: var(--pink-text);
   text-decoration: underline;
 }
+
+/* Služby: stejný vizuální rytmus jako značka, čitelná textová stránka. */
+.service-page .container{max-width:900px}
+.service-page h1{font-size:clamp(36px,5vw,58px);margin-bottom:28px}
+.service-page h2{font-size:clamp(23px,3vw,30px);margin-top:42px}
+.service-page ul{padding:22px 26px 22px 44px;background:var(--card);border:1px solid var(--border);border-radius:20px;line-height:1.8}
+.service-page li::marker{color:var(--pink-text)}
+.service-page a.btn-primary{color:#fff;text-decoration:none}
+@media(max-width:600px){.service-page ul{padding:18px 18px 18px 34px}}
