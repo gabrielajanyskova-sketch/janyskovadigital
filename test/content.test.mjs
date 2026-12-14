@@ -58,6 +58,7 @@ test('3D printing has a genuine protected contact form and accessible entry poin
   for (const f of ['jmeno', 'email', 'message', 'typ', 'subject', 'botcheck']) assert(page.includes('name="'+f+'"'), f);
   assert(page.includes('Nová poptávka z webu — 3D tisk'));
   assert(page.includes('Ilustrační vizualizace'));
-  assert(read('index.html').includes('href="/3d-tisk"'));
+  assert.match(read('index.html'), /class="cta">Mám zájem<\/a>\s*<a href="\/3d-tisk" class="nav-print"><svg/);
+  assert.match(read('index.html'), /class="nav-print-icon"[^>]*aria-hidden="true"/);
   assert(!page.includes('Vyzkoušet poptávku'));
 });

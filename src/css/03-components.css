@@ -328,6 +328,20 @@ a.webtest-inline-link:hover {
   align-items: center;
   gap: 6px;
 }
+.nav-links a.nav-print,
+.menu-group a.nav-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-print-icon {
+  flex-shrink: 0;
+  color: var(--pink);
+}
+.menu-group .nav-print-icon {
+  width: 29px;
+  height: 29px;
+}
 .nav-badge {
   font-size: 9px;
   font-weight: 700;
