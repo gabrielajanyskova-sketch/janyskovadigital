@@ -34,7 +34,7 @@ test('schema domains, shared business identity and generated FAQ are consistent'
 });
 
 test('service URLs exist, canonicalize and occur in sitemap without old root redirect', () => {
-  for (const slug of ['tvorba-webu', 'eshop']) {
+  for (const slug of ['tvorba-webu', 'eshop', '3d-tisk']) {
     assert(read(`${slug}.html`).includes(`rel="canonical" href="https://janyskovadigital.cz/${slug}"`));
     assert(read('sitemap.xml').includes(`<loc>https://janyskovadigital.cz/${slug}</loc>`));
     assert(!read('_redirects').includes(`/${slug} / 301`));
@@ -50,4 +50,14 @@ test('CI runs tests on supported pinned Node; prices originate from shared data'
     assert(read('llms.txt').includes(offer.itemOffered.name));
     assert(read('llms.txt').includes(Number(offer.price).toLocaleString('cs-CZ')));
   }
+});
+
+test('3D printing has a genuine protected contact form and accessible entry points', () => {
+  const page = read('3d-tisk.html');
+  assert.match(page, /<form[^>]+id="contact-form"[^>]+action="\/api\/contact"[^>]+data-turnstile/);
+  for (const f of ['jmeno', 'email', 'message', 'typ', 'subject', 'botcheck']) assert(page.includes('name="'+f+'"'), f);
+  assert(page.includes('Nová poptávka z webu — 3D tisk'));
+  assert(page.includes('Ilustrační vizualizace'));
+  assert(read('index.html').includes('href="/3d-tisk"'));
+  assert(!page.includes('Vyzkoušet poptávku'));
 });

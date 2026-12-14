@@ -21,5 +21,5 @@ if (hamburger && mobileMenu) {
     if (!release) closeMenu();
   });
   mobileMenu.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
-  window.matchMedia('(min-width: 769px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+  window.matchMedia('(min-width: 1051px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 }
