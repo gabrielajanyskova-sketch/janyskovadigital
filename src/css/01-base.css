@@ -188,6 +188,11 @@ nav {
   justify-content: space-between;
   align-items: center;
 }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
 .logo,
 .nav-links a {
   text-decoration: none;
