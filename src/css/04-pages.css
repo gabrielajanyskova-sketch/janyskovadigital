@@ -345,3 +345,15 @@
 .service-page li::marker{color:var(--pink-text)}
 .service-page a.btn-primary{color:#fff;text-decoration:none}
 @media(max-width:600px){.service-page ul{padding:18px 18px 18px 34px}}
+
+/* Reference: příběhy klientů */
+.page-legal .ref-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+.page-legal .ref-toc a { border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.page-legal .ref-case { padding-top: 24px; margin-top: 32px; border-top: 1px solid var(--border); scroll-margin-top: 90px; }
+.page-legal .ref-meta { font-size: 13px; letter-spacing: .5px; color: var(--pink-text, var(--pink)); margin-top: -4px; }
+.page-legal .ref-case h3 { font-size: 17px; color: var(--text); margin: 24px 0 8px; }
+.page-legal .ref-list { margin: 0 0 16px; padding-left: 20px; color: var(--text-dim); font-size: 15px; line-height: 1.85; }
+.page-legal .ref-quote { margin: 24px 0; padding: 20px 24px; border-left: 3px solid var(--pink); background: rgba(240, 20, 122, 0.05); border-radius: 0 16px 16px 0; }
+.page-legal .ref-quote p:first-child { color: var(--text); font-style: italic; margin-bottom: 10px; }
+.page-legal .ref-quote .ref-who { font-style: normal; margin: 0; font-size: 13px; color: var(--text-dim); }
+.page-legal .ref-common { margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--border); }
