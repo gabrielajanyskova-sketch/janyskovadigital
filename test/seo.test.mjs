@@ -166,3 +166,15 @@ test('FAQPage: every question is a short visible question, not a captured page s
     }
   }
 });
+
+test('SEO: sitemap contains no redirect source and Barter uses its final URL', async () => {
+  const sitemap = await readFile('sitemap.xml', 'utf8');
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
+  const redirects = (await readFile('_redirects', 'utf8')).split('\n')
+    .map(line => line.trim().split(/\s+/))
+    .filter(([from, to, status]) => from?.startsWith('/') && to && /^30[1278]$/.test(status || '') && !/[:*]/.test(from))
+    .map(([from]) => from);
+  for (const url of urls) assert.ok(!redirects.includes(new URL(url).pathname), `Redirect in sitemap: ${url}`);
+  assert.ok(urls.includes(`${origin}/barter/`));
+  assert.ok(!urls.includes(`${origin}/barter`));
+});
